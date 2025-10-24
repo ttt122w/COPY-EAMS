@@ -1,0 +1,100 @@
+# ===================================
+# 🔥 BACKEND (Django + Python)
+# ===================================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.o
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# SQLite DB
+db.sqlite3
+*.sqlite
+
+# Environment and secrets
+.env
+.flaskenv
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test and coverage
+.pytest_cache/
+.coverage
+*.egg-info/
+*.pot
+*.mo
+
+# Build artifacts
+dist/
+build/
+
+# ===================================
+# ⚡ FRONTEND (Laravel + JS + Composer)
+# ===================================
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+.phpunit.cache
+/auth.json
+
+# Laravel directories
+/vendor/
+/node_modules/
+/storage/*.key
+/storage/pail
+/public/storage
+/public/hot
+/public/build
+
+# Laravel test/dev artifacts
+/.idea/
+/.vscode/
+/.fleet/
+/.nova/
+/.zed/
+/sample_test_test
+
+# Laravel Homestead
+Homestead.json
+Homestead.yaml
+
+# ===================================
+# 🐳 Docker-Related (optional)
+# ===================================
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Local volumes
+frontend_storage/
+frontend_cache/
+db_data/
+
+# ===================================
+# ✨ Recommended Additions (if used)
+# ===================================
+*.pid
+*.bak
+*.tmp
+*.swp
+*.swo
+*.tar.gz
+*.zip
+*.coverage
+*.log.*
+*.log-*
+
+Old_*
